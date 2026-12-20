@@ -11,12 +11,12 @@ All figures use 2021 as the baseline (2021 average = 100) and cover 43 markets i
 * **Every province followed the same pattern.** Provincial peaks ranged from about 220 to 233, and current levels from about 178 to 196. Western (196) and Northern (193) are highest now, and North Western (178) is lowest. The gaps between provinces are small compared with the national shock.
 * **Long-run view for rice (WFP data).** The average retail price of white rice rose from about Rs 77/kg in 2015-2018 to about Rs 247/kg in 2023-2025 (+219%, nominal prices), using the same 24 markets in both periods.
 
-!\[Food price indices](food\_index\_chart.png)
-!\[Year-on-year food price inflation](inflation\_chart.png)
-!\[Food price index by province](province\_chart.png)
+![Food price indices](food_index_chart.png)
+![Year-on-year food price inflation](inflation_chart.png)
+![Food price index by province](province_chart.png)
 
-!\[Dashboard overview](dashboard/dashboard\_overview.jpg)
-!\[Dashboard regions](dashboard/dashboard\_regions.jpg)
+![Dashboard overview](dashboard/dashboard_overview.jpg)
+![Dashboard regions](dashboard/dashboard_regions.jpg)
 
 ## Data
 
@@ -48,7 +48,7 @@ The raw data files are not included in this repository. Download them from the l
 
 * `notebooks/`: analysis notebook (Python, pandas, matplotlib)
 * `dashboard/`: Power BI file and screenshots
-* Chart images: `food\\\_index\\\_chart.png`, `inflation\\\_chart.png`, `province\\\_chart.png`
+* Chart images: `food_index_chart.png`, `inflation_chart.png`, `province_chart.png`
 
 ## Tools
 
